@@ -208,6 +208,12 @@ a {
   min-height: 100%;
 }
 
+/* The hidden attribute must win over .card { display: flex },
+   otherwise category filters can't hide non-matching cards. */
+.card[hidden] {
+  display: none;
+}
+
 .card-media {
   background: #0e121a;
   aspect-ratio: 1 / 1;

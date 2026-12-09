@@ -255,6 +255,23 @@
         "in_stock": true
     },
     {
+        "id": "gamesir-g7-pro-8k-pc-black",
+        "name": "GameSir G7 Pro 8K PC Wireless Gaming Controller for Esports (Black)",
+        "category": "controllers",
+        "brand": "GameSir",
+        "asin": "B0HDT94SVJ",
+        "image": "img/gamesir-g7-pro-8k-pc-black.jpg",
+        "image_source": "https://m.media-amazon.com/images/I/813woQfLQ2L._SL1500_.jpg",
+        "retailer": "Amazon",
+        "retailer_url": "https://www.amazon.com/dp/B0HDT94SVJ",
+        "affiliate_url": null,
+        "price": 79.99,
+        "currency": "USD",
+        "price_as_of": "2026-12-09T00:01:00Z",
+        "short_blurb": "Wireless PC esports controller with 8000 Hz polling (wired and 2.4 GHz) and 0.25 ms wired latency, Gen-2 GameSir Mag-Res TMR anti-drift sticks, dual-mode microswitch / Hall Effect analog triggers, 4 remappable back buttons, 6-axis motion control, and a 1200 mAh rechargeable battery. Windows PC compatible, customizable via GameSir Connect.",
+        "in_stock": true
+    },
+    {
         "id": "8bitdo-ultimate-2c-mint",
         "name": "8BitDo Ultimate 2C Wireless Controller for Windows PC & Android (Mint)",
         "category": "controllers",
