@@ -1105,6 +1105,23 @@
     "in_stock": true
   },
   {
+    "id": "corsair-mm700-rgb-extended-black",
+    "name": "CORSAIR MM700 RGB Extended Cloth Gaming Mouse Pad (Black)",
+    "category": "mousepads",
+    "brand": "CORSAIR",
+    "asin": "B08QSNNV5H",
+    "image": "img/corsair-mm700-rgb-extended-black.jpg",
+    "image_source": "https://m.media-amazon.com/images/I/615s+xM099L._AC_SL1500_.jpg",
+    "retailer": "Amazon",
+    "retailer_url": "https://www.amazon.com/dp/B08QSNNV5H",
+    "affiliate_url": null,
+    "price": 44.99,
+    "currency": "USD",
+    "price_as_of": "2026-12-27T11:55:33Z",
+    "short_blurb": "36.6 x 15.8 in extended cloth desk mat with 360-degree three-zone RGB lighting, built-in 2-port USB hub, and 4 mm plush rubber base.",
+    "in_stock": true
+  },
+  {
     "id": "logitech-g305-lightspeed-black",
     "name": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse (Black)",
     "category": "mice",
