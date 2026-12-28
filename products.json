@@ -629,6 +629,23 @@
     "in_stock": true
   },
   {
+    "id": "logitech-g-yeti-gx-black",
+    "name": "Logitech G Yeti GX Dynamic RGB Gaming USB Microphone (Black)",
+    "category": "streaming",
+    "brand": "Logitech G",
+    "asin": "B0BZBZK4DS",
+    "image": "img/logitech-g-yeti-gx-black.jpg",
+    "image_source": "https://m.media-amazon.com/images/I/61YTNgk4vUL.jpg",
+    "retailer": "Amazon",
+    "retailer_url": "https://www.amazon.com/dp/B0BZBZK4DS",
+    "affiliate_url": null,
+    "price": 89.99,
+    "currency": "USD",
+    "price_as_of": "2026-12-25T11:53:56Z",
+    "short_blurb": "Supercardioid dynamic USB mic that rejects key clicks, with dual LIGHTSYNC RGB zones, Blue VO!CE filters, and Smart Audio Lock to prevent clipping.",
+    "in_stock": true
+  },
+  {
     "id": "razer-blackshark-v3-x-hyperspeed-black",
     "name": "Razer BlackShark V3 X HyperSpeed Wireless Gaming Headset (Black)",
     "category": "headsets",
