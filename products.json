@@ -452,9 +452,9 @@
     "retailer": "Amazon",
     "retailer_url": "https://www.amazon.com/dp/B092CB69Q4",
     "affiliate_url": null,
-    "price": 144.95,
+    "price": 145.05,
     "currency": "USD",
-    "price_as_of": "2027-01-01T11:57:20Z",
+    "price_as_of": "2027-01-01T11:58:51Z",
     "short_blurb": "Reimagined G502 with LIGHTFORCE hybrid optical-mechanical switches, HERO 25K sensor, LIGHTSPEED wireless, and 8-LED LIGHTSYNC RGB.",
     "in_stock": true
   },
@@ -996,9 +996,9 @@
     "retailer": "Amazon",
     "retailer_url": "https://www.amazon.com/dp/B0D1DN9GR2",
     "affiliate_url": null,
-    "price": 118.8,
+    "price": 116.64,
     "currency": "USD",
-    "price_as_of": "2027-01-01T11:57:20Z",
+    "price_as_of": "2027-01-01T11:58:51Z",
     "short_blurb": "Ultra-thin low-profile wireless tenkeyless keyboard with LIGHTSPEED 2.4GHz and Bluetooth, double-shot PBT keycaps, sound-dampening layers, and LIGHTSYNC RGB.",
     "in_stock": true
   },
