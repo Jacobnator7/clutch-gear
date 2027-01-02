@@ -554,9 +554,9 @@
     "retailer": "Amazon",
     "retailer_url": "https://www.amazon.com/dp/B0BXHL5DMD",
     "affiliate_url": null,
-    "price": 139,
+    "price": 159.99,
     "currency": "USD",
-    "price_as_of": "2027-01-02T12:00:00Z",
+    "price_as_of": "2027-01-02T12:03:15Z",
     "short_blurb": "LCD keys, a touch strip, and four dials for hands-on control of audio, video, lighting, and more across your streaming apps.",
     "in_stock": true
   },
